@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T00:56:04-05:00",
+  "updated_at": "2026-12-31T10:27:12-05:00",
   "server": {
-    "version": "3.0.0",
-    "notes": "Kurival v3.0.0: SQLite local, sincronización Google Drive appDataFolder y actualizaciones vía GitHub Releases"
+    "version": "3.0.2",
+    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical"
   },
   "web": {
-    "version": "3.0.1",
-    "notes": "Teclado PIN fijo sin salto al mostrar error y mensajes detallados de conexión",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.1/kurival-web-3.0.1.zip",
-    "sha256": "96d2ccc4eb3db1ce484357c729b5ae68fa2b3f5466c1a76b740f74586dafa663"
+    "version": "3.0.2",
+    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-web-3.0.2.zip",
+    "sha256": "842f7f0d35846b70f66be41b6cb4d1a03198441d7141e34f4016a620f7f277e7"
   },
   "pc": {
     "version": "3.0.0",
