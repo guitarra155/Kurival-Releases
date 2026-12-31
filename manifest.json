@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T11:24:10-05:00",
+  "updated_at": "2026-12-31T17:28:33-05:00",
   "server": {
-    "version": "3.0.2",
-    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical"
+    "version": "3.0.6",
+    "notes": "Cálculo Efectivo/Digital con transferencias, diseño sin bordes, Ayuda animada, Acerca de, Widget adaptable con privacidad y precedencia OTA/APK"
   },
   "web": {
-    "version": "3.0.5",
-    "notes": "Login con dígitos grandes, onda dual 640ms y fondo difuminado Kurival, lectura rápida de OTA y recuperación SQLite tras recarga",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.5/kurival-web-3.0.5.zip",
-    "sha256": "b3225509a5d9e251c1e72f09485e9fbaa990ac3ecf2dace91e629069f1b20bb1"
+    "version": "3.0.6",
+    "notes": "Cálculo Efectivo/Digital con transferencias, diseño sin bordes, Ayuda animada, Acerca de, Widget adaptable con privacidad y precedencia OTA/APK",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.6/kurival-web-3.0.6.zip",
+    "sha256": "3e850e399eb23e1c3128048a09491d6dfbaeb2690db59ef657ac0756caffe947"
   },
   "pc": {
     "version": "3.0.2",
@@ -41,19 +41,19 @@
     }
   },
   "movil": {
-    "version": "3.0.2",
+    "version": "3.0.6",
     "min_version": "1.0.0",
     "mandatory": false,
-    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
+    "notes": "Cálculo Efectivo/Digital con transferencias, diseño sin bordes, Ayuda animada, Acerca de, Widget adaptable con privacidad y precedencia OTA/APK",
     "artifacts": {
       "android": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-android-3.0.2.apk",
-        "sha256": "322bebaf3b96c0ea0b9b7bcd8389f109933f893a25c631cd0e64dd712d8cf40a"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.6/kurival-android-3.0.6.apk",
+        "sha256": "92b25542094278728e956ab2ba8b17767b64ab49251205431c3e2144fe552afd"
       }
     },
     "android": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-android-3.0.2.apk",
-      "sha256": "322bebaf3b96c0ea0b9b7bcd8389f109933f893a25c631cd0e64dd712d8cf40a"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.6/kurival-android-3.0.6.apk",
+      "sha256": "92b25542094278728e956ab2ba8b17767b64ab49251205431c3e2144fe552afd"
     }
   }
 }
