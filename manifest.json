@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T10:27:12-05:00",
+  "updated_at": "2026-12-31T10:27:54-05:00",
   "server": {
     "version": "3.0.2",
     "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical"
@@ -10,50 +10,50 @@
     "version": "3.0.2",
     "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
     "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-web-3.0.2.zip",
-    "sha256": "842f7f0d35846b70f66be41b6cb4d1a03198441d7141e34f4016a620f7f277e7"
+    "sha256": "40640699ca5f7ca4a37fb136027b432415d372e15d908af1e5ba10a211a6f04b"
   },
   "pc": {
-    "version": "3.0.0",
+    "version": "3.0.2",
     "min_version": "1.0.0",
     "mandatory": false,
-    "notes": "Kurival v3.0.0: SQLite local, sincronización Google Drive appDataFolder y actualizaciones vía GitHub Releases",
+    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
     "artifacts": {
       "linux": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-linux-3.0.0",
-        "sha256": "d5e3deaf4be4bd4bc86a8f7cc8bd5d87954b9557b0d662bb07c8e9e2c6ad7631"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-linux-3.0.2",
+        "sha256": "ba2782f7f330d4ba42b4fbef64f409930a2cded3a302171286794d3267ed44e2"
       },
       "windows": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-windows-3.0.0.exe",
-        "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-windows-3.0.0.exe",
-        "sha256": "9bdec8e7bdd96a1c01a2afad67cc9438821181ad9753cd15d9506c7e6938b8a4",
-        "exe_sha256": "9bdec8e7bdd96a1c01a2afad67cc9438821181ad9753cd15d9506c7e6938b8a4"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+        "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+        "sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649",
+        "exe_sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649"
       }
     },
     "linux": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-linux-3.0.0",
-      "sha256": "d5e3deaf4be4bd4bc86a8f7cc8bd5d87954b9557b0d662bb07c8e9e2c6ad7631"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-linux-3.0.2",
+      "sha256": "ba2782f7f330d4ba42b4fbef64f409930a2cded3a302171286794d3267ed44e2"
     },
     "windows": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-windows-3.0.0.exe",
-      "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-windows-3.0.0.exe",
-      "sha256": "9bdec8e7bdd96a1c01a2afad67cc9438821181ad9753cd15d9506c7e6938b8a4",
-      "exe_sha256": "9bdec8e7bdd96a1c01a2afad67cc9438821181ad9753cd15d9506c7e6938b8a4"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+      "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+      "sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649",
+      "exe_sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649"
     }
   },
   "movil": {
-    "version": "3.0.0",
+    "version": "3.0.2",
     "min_version": "1.0.0",
     "mandatory": false,
-    "notes": "Kurival v3.0.0: SQLite local, sincronización Google Drive appDataFolder y actualizaciones vía GitHub Releases",
+    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
     "artifacts": {
       "android": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-android-3.0.0.apk",
-        "sha256": "d001ce0cc819368486d2634301b3e963d5202dba6cd2c64a4e5ae493241dbf28"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-android-3.0.2.apk",
+        "sha256": "322bebaf3b96c0ea0b9b7bcd8389f109933f893a25c631cd0e64dd712d8cf40a"
       }
     },
     "android": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.0/kurival-android-3.0.0.apk",
-      "sha256": "d001ce0cc819368486d2634301b3e963d5202dba6cd2c64a4e5ae493241dbf28"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-android-3.0.2.apk",
+      "sha256": "322bebaf3b96c0ea0b9b7bcd8389f109933f893a25c631cd0e64dd712d8cf40a"
     }
   }
 }
