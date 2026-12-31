@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T10:27:54-05:00",
+  "updated_at": "2026-12-31T11:11:31-05:00",
   "server": {
     "version": "3.0.2",
     "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical"
   },
   "web": {
-    "version": "3.0.2",
-    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-web-3.0.2.zip",
-    "sha256": "40640699ca5f7ca4a37fb136027b432415d372e15d908af1e5ba10a211a6f04b"
+    "version": "3.0.3",
+    "notes": "Íconos vectoriales SVG en toda la interfaz, sombreado superior móvil y empaquetado MSIX+NSIS",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.3/kurival-web-3.0.3.zip",
+    "sha256": "9090a2dcdbfcb8033603cf563d10b4967b2a83ef12f9f7264874039e77cf57dd"
   },
   "pc": {
     "version": "3.0.2",
