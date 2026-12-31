@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T17:47:39-05:00",
+  "updated_at": "2026-12-31T17:52:26-05:00",
   "server": {
     "version": "3.0.9",
     "notes": "Corrección crash addListener.then en Android, animación de carga centrada y widget adaptable horizontal/cuadrado/vertical"
   },
   "web": {
-    "version": "3.0.9",
-    "notes": "Corrección crash addListener.then en Android, animación de carga centrada y widget adaptable horizontal/cuadrado/vertical",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.9/kurival-web-3.0.9.zip",
-    "sha256": "b9ce57089fbf181f0b7cda9a3bd0efa8d5017ba185f5ab2f02b61d3bbf92d7e8"
+    "version": "3.0.10",
+    "notes": "Corrección ReferenceError en ResumenView (Ritmo y Salud Financiera)",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.10/kurival-web-3.0.10.zip",
+    "sha256": "1cd6183f3a7aa479dac795ddfc49dd4a6b5d7962d6d80a7271131a994c6de9a6"
   },
   "pc": {
     "version": "3.0.2",
