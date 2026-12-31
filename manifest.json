@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T17:28:33-05:00",
+  "updated_at": "2026-12-31T17:34:39-05:00",
   "server": {
-    "version": "3.0.6",
-    "notes": "Cálculo Efectivo/Digital con transferencias, diseño sin bordes, Ayuda animada, Acerca de, Widget adaptable con privacidad y precedencia OTA/APK"
+    "version": "3.0.7",
+    "notes": "Widget compacto sin estiramiento, arranque rápido con animación Kurival y sección Ritmo y Salud Financiera"
   },
   "web": {
-    "version": "3.0.6",
-    "notes": "Cálculo Efectivo/Digital con transferencias, diseño sin bordes, Ayuda animada, Acerca de, Widget adaptable con privacidad y precedencia OTA/APK",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.6/kurival-web-3.0.6.zip",
-    "sha256": "3e850e399eb23e1c3128048a09491d6dfbaeb2690db59ef657ac0756caffe947"
+    "version": "3.0.7",
+    "notes": "Widget compacto sin estiramiento, arranque rápido con animación Kurival y sección Ritmo y Salud Financiera",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.7/kurival-web-3.0.7.zip",
+    "sha256": "9b2d6af2b5c71d9eac87ad388412f8fa4c6fd381c1e1247b4b009b0b920b81f4"
   },
   "pc": {
     "version": "3.0.2",
@@ -41,19 +41,19 @@
     }
   },
   "movil": {
-    "version": "3.0.6",
+    "version": "3.0.7",
     "min_version": "1.0.0",
     "mandatory": false,
-    "notes": "Cálculo Efectivo/Digital con transferencias, diseño sin bordes, Ayuda animada, Acerca de, Widget adaptable con privacidad y precedencia OTA/APK",
+    "notes": "Widget compacto sin estiramiento, arranque rápido con animación Kurival y sección Ritmo y Salud Financiera",
     "artifacts": {
       "android": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.6/kurival-android-3.0.6.apk",
-        "sha256": "92b25542094278728e956ab2ba8b17767b64ab49251205431c3e2144fe552afd"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.7/kurival-android-3.0.7.apk",
+        "sha256": "4abfa5a31a471de91114232ca5f231c6d87303dfb77ea2807f5275ecede94176"
       }
     },
     "android": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.6/kurival-android-3.0.6.apk",
-      "sha256": "92b25542094278728e956ab2ba8b17767b64ab49251205431c3e2144fe552afd"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.7/kurival-android-3.0.7.apk",
+      "sha256": "4abfa5a31a471de91114232ca5f231c6d87303dfb77ea2807f5275ecede94176"
     }
   }
 }
