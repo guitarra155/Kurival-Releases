@@ -1,59 +1,59 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T17:45:30-05:00",
+  "updated_at": "2026-12-31T17:47:39-05:00",
   "server": {
-    "version": "3.0.8",
-    "notes": "Corrección bloqueo al iniciar, animación de arranque y actualización visual completa en Android, Linux y Windows"
+    "version": "3.0.9",
+    "notes": "Corrección crash addListener.then en Android, animación de carga centrada y widget adaptable horizontal/cuadrado/vertical"
   },
   "web": {
-    "version": "3.0.8",
-    "notes": "Corrección bloqueo al iniciar, animación de arranque y actualización visual completa en Android, Linux y Windows",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-web-3.0.8.zip",
-    "sha256": "3399a70eccbf435288a4ee7f4a102507e6c2196a2bbf5afd3241e2cf9f28f152"
+    "version": "3.0.9",
+    "notes": "Corrección crash addListener.then en Android, animación de carga centrada y widget adaptable horizontal/cuadrado/vertical",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.9/kurival-web-3.0.9.zip",
+    "sha256": "b9ce57089fbf181f0b7cda9a3bd0efa8d5017ba185f5ab2f02b61d3bbf92d7e8"
   },
   "pc": {
-    "version": "3.0.8",
+    "version": "3.0.2",
     "min_version": "1.0.0",
     "mandatory": false,
-    "notes": "Corrección bloqueo al iniciar, animación de arranque y actualización visual completa en Android, Linux y Windows",
+    "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical",
     "artifacts": {
       "linux": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-linux-3.0.8",
-        "sha256": "9e6cc472fc0764433d3a0f7b30b0d8353ff411a961ab7347415e502921ae67f7"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-linux-3.0.2",
+        "sha256": "ba2782f7f330d4ba42b4fbef64f409930a2cded3a302171286794d3267ed44e2"
       },
       "windows": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-windows-3.0.8.exe",
-        "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-windows-3.0.8.exe",
-        "sha256": "78553add7d306d3735836f48510b4cb3ab5c2f5171c87d0b451e23dee29d962f",
-        "exe_sha256": "78553add7d306d3735836f48510b4cb3ab5c2f5171c87d0b451e23dee29d962f"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+        "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+        "sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649",
+        "exe_sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649"
       }
     },
     "linux": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-linux-3.0.8",
-      "sha256": "9e6cc472fc0764433d3a0f7b30b0d8353ff411a961ab7347415e502921ae67f7"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-linux-3.0.2",
+      "sha256": "ba2782f7f330d4ba42b4fbef64f409930a2cded3a302171286794d3267ed44e2"
     },
     "windows": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-windows-3.0.8.exe",
-      "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-windows-3.0.8.exe",
-      "sha256": "78553add7d306d3735836f48510b4cb3ab5c2f5171c87d0b451e23dee29d962f",
-      "exe_sha256": "78553add7d306d3735836f48510b4cb3ab5c2f5171c87d0b451e23dee29d962f"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+      "exe_url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.2/kurival-windows-3.0.2.exe",
+      "sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649",
+      "exe_sha256": "e22f2e072e48cef175bb371a4075f7aaa93d6b96a923d06924de5fcc6d58b649"
     }
   },
   "movil": {
-    "version": "3.0.8",
+    "version": "3.0.9",
     "min_version": "1.0.0",
     "mandatory": false,
-    "notes": "Corrección bloqueo al iniciar, animación de arranque y actualización visual completa en Android, Linux y Windows",
+    "notes": "Corrección crash addListener.then en Android, animación de carga centrada y widget adaptable horizontal/cuadrado/vertical",
     "artifacts": {
       "android": {
-        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-android-3.0.8.apk",
-        "sha256": "4390a4c409b0dea0e201b6fa95faebbc563d4a1e6da1ee1ec3244e8632f336ee"
+        "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.9/kurival-android-3.0.9.apk",
+        "sha256": "d21a6c2c92872d369dd09449ba9e0d4250e8b807f8b9c368053dfbad52fabe68"
       }
     },
     "android": {
-      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.8/kurival-android-3.0.8.apk",
-      "sha256": "4390a4c409b0dea0e201b6fa95faebbc563d4a1e6da1ee1ec3244e8632f336ee"
+      "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.9/kurival-android-3.0.9.apk",
+      "sha256": "d21a6c2c92872d369dd09449ba9e0d4250e8b807f8b9c368053dfbad52fabe68"
     }
   }
 }
