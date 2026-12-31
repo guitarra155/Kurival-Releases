@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "global_min_version": "1.0.0",
-  "updated_at": "2026-12-31T11:18:34-05:00",
+  "updated_at": "2026-12-31T11:24:10-05:00",
   "server": {
     "version": "3.0.2",
     "notes": "Corrección fetch Illegal invocation en verificador de actualizaciones y teclado PIN sin salto vertical"
   },
   "web": {
-    "version": "3.0.4",
-    "notes": "Habilitar desbloqueo con huella al iniciar en Android",
-    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.4/kurival-web-3.0.4.zip",
-    "sha256": "2548a894714ed91f6aa6fdaa52c01b3eb4148bf5fb3ab9da246a857771e1eac6"
+    "version": "3.0.5",
+    "notes": "Login con dígitos grandes, onda dual 640ms y fondo difuminado Kurival, lectura rápida de OTA y recuperación SQLite tras recarga",
+    "url": "https://github.com/guitarra155/Kurival-Releases/releases/download/v3.0.5/kurival-web-3.0.5.zip",
+    "sha256": "b3225509a5d9e251c1e72f09485e9fbaa990ac3ecf2dace91e629069f1b20bb1"
   },
   "pc": {
     "version": "3.0.2",
